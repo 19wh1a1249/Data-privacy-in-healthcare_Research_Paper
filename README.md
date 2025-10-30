@@ -1,1 +1,2 @@
-# Data-privacy-in-healthcare_Research_Paper
+This project is a research-based study focused on analyzing how blockchain technology can improve data privacy and security in the healthcare sector. The research investigates modern challenges such as cyberattacks, data breaches, and interoperability issues while proposing blockchain as a secure, decentralized solution for managing Electronic Health Records (EHRs).
+The study emphasizes the importance of HIPAA and GDPR compliance, exploring how decentralized systems can enhance trust, transparency, and accessibility without compromising patient confidentiality.
